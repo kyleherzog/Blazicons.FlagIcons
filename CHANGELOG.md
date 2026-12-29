@@ -1,6 +1,10 @@
 # Changelog
 These are the list of changes to each version that has been released.
 
+## 3.2
+- [x] Updated Flag Icons to v7.10.0
+- [x] Updated Blazicons to v4.1.27
+
 ## 3.1
 - [x] Updated Flag Icons to v7.6.0
 
